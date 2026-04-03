@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm Marco 👋
 
-<!--
-**marcoArCha/marcoArCha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineer from Costa Rica 🇨🇷 with 1+ year of professional experience
+in backend operations, API integration, and data pipelines.
 
-Here are some ideas to get you started:
+## What I work with
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **AI & APIs:** OpenAI API, Gemini API, LLM integration, AI Agents
+- **Backend:** REST APIs, XPath, JSON/XML, ETL pipelines
+- **Cloud:** AWS Lambda, S3, EC2, Elasticsearch
+- **Tools:** React, n8n, Postman, SQL Server
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+- 🤖 An AI agent using the Gemini API with Python scripts as callable tools
+- 📚 Exploring RAG (Retrieval-Augmented Generation) architectures
+
+## Areas I've worked on
+APIs · Data ETL · AI Agents · RAG
